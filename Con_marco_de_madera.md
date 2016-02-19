@@ -16,7 +16,7 @@ En el siguiente link está la lista de materiales:
 Para darse un idea de los tiempos que demoró la fabricación de la impresora del club:
 La fabricación comenzó el viernes 7 de junio del 2013, y la primera pieza se imprimió el 19 de julio. Juntándonos los viernes, y con un viernes salteado por ser feriado.
 
-Ver en el archivo \[\[https://labi.fi.uba.ar/chiliproject/attachments/1151/Prusai3boxframeconstruction.pdf\]\] mas detalles sobre la construcción. Talvez no todas las piezas coinciden con el modelo armado en el club, pero está bastante detallado y tiene muchas fotos.
+Ver en el archivo [Prusai3boxframeconstruction.pdf](../Prusai3boxframeconstruction.pdf) mas detalles sobre la construcción. Talvez no todas las piezas coinciden con el modelo armado en el club, pero está bastante detallado y tiene muchas fotos.
 
 Marco de madera
 ---------------
