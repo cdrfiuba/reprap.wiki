@@ -22,7 +22,7 @@ Marco de madera
 
 Lo primero que se hace es ensamblar el marco de madera.
 
-\[\[Construcción del marco de madera\]\]
+[Construcción del marco de madera](Construcción_del_marco_de_madera)
 
 Cortes de Varillas:
 -------------------
@@ -58,7 +58,7 @@ Se construyó la base del eje Y, utilizando piezas pre-impresas.
 
 Aunque no figura en el modelo original, usamos una tabla de 55x55 como base y atornillamos el marco a esta. Le pusimos 4 patitas de goma del lado de abajo. Se deja espacio en el perímetro para ponerle una pecera de acrílico y evitar que la toquen. Para esto, antes de atornillar el marco hay que tener en cuenta el movimiento del eje Y, el marco no va centrado en el medio de la base.
 
-\[\[Construcción del eje Y\]\]
+[Construcción del eje Y](Construcción_del_eje_Y)
 
 Extrusor (INCOMPLETO)
 ---------------------
@@ -74,7 +74,7 @@ Para armar el extrusor se necesitan las siguientes piezas:
 - 1 Motor NEMA17
 
 Vino el diseñador y fabricante del Hotend Argento, Javier Ameghino y nos dió una charla muy interesante.
-\[\[Datos útiles sacados de la charla de Javier\]\]
+[Datos útiles sacados de la charla de Javier](Datos_útiles_sacados_de_la_charla_de_Javier)
 
 Se obtuvieron las piezas impresas. Se necesita un motor,
 Atornillar un motor al cuerpo del extrusor y ponerle el engranaje chiquito. Al engranaje grande hay que ponerle un tornillo grande con cabeza exagonal que tiene una zona fresada con muescas en la mitad.
@@ -118,7 +118,7 @@ Cableado
 
 Desarmamos un cable paralelo de una impresora vieja, y de ahí sacamos todos los cables finitos para la impresora.
 
-\[\[Cableado\]\]
+[Cableado](Cableado)
 
 Programación del Firmware de la impresora
 -----------------------------------------
@@ -131,7 +131,7 @@ En principio conozco 3 modelos de firmware, estos son gratuitos y de código abi
 - Repetier
 
 En nuestro caso particular usamos Marlin 1.0 , que es el más común, es más rápido porque predice los movimientos con anticipación "LOOK AHEAD".
-\[\[Instalación del Firmware\]\]
+[Instalación del Firmware](Instalación_del_Firmware)
 Talvez en el futuro hay que analizar las otras versiones de firmware también para asegurarnos que estamos usando la mejor. Puede cambiar mucho el comportamiento de la impresora con las diferentes versiones de firmware.
 
 Fin de carrera con sensor Hall
