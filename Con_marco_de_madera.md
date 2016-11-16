@@ -11,7 +11,7 @@ http://www.reprap.org/wiki/Clone\_wars:\_Prusa\_iteraci%C3%B3n\_3
 http://www.reprap.org/wiki/Prusa\_i3\_Build\_Manual
 
 En el siguiente link está la lista de materiales:
-[](Materiales necesarios)
+[](Materiales_necesarios)
 
 Para darse un idea de los tiempos que demoró la fabricación de la impresora del club:
 La fabricación comenzó el viernes 7 de junio del 2013, y la primera pieza se imprimió el 19 de julio. Juntándonos los viernes, y con un viernes salteado por ser feriado.
