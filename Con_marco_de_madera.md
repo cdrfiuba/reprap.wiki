@@ -11,7 +11,7 @@ http://www.reprap.org/wiki/Clone\_wars:\_Prusa\_iteraci%C3%B3n\_3
 http://www.reprap.org/wiki/Prusa\_i3\_Build\_Manual
 
 En el siguiente link está la lista de materiales:
-\[\[Materiales necesarios\]\]
+[](Materiales necesarios)
 
 Para darse un idea de los tiempos que demoró la fabricación de la impresora del club:
 La fabricación comenzó el viernes 7 de junio del 2013, y la primera pieza se imprimió el 19 de julio. Juntándonos los viernes, y con un viernes salteado por ser feriado.
@@ -101,7 +101,7 @@ Sobre el circuito impreso de la cama se apoya un vidrio con las siguientes carac
 ![](Vidrio.png)
 
 Y se lo sujeta con broches de librería metálicos como el de la imágen
-![](https://labi.fi.uba.ar/chiliproject/attachments/1149/Broche.jpeg)
+![](Broche.jpeg)
 
 Modificación en la alimentación de la cama calefaccionada.
 ----------------------------------------------------------
