@@ -110,7 +110,7 @@ Como no contábamos con esta fuente, usamos una fuente de PC para alimentar toda
 http://www.interelec.com.ar/index.php?page=shop.product\_details&flypage=flypage.tpl&product\_id=128&category\_id=54&option=com\_virtuemart&Itemid=53
 La salida de esta fuente se conecta directo a la resistencia de la cama, y se le coloca en paralelo un led con una resistencia.
 Se busca poder encender y apagar la fuente mediante la placa controladora RAMPS. La bornera que controla la corriente de la resistencia, entrega 12v cuando se enciende. Está preparada para aguantar mucha corriente, toda la que necesita la resistencia, pero nosotros sólo vamos a tomar unos miliamperes para encender un MOC (opto-triac). Este MOC controla un triac que enciende y apaga la fuente.
-VER EL CIRCUITO \[\[https://labi.fi.uba.ar/chiliproject/attachments/1150/ControlTemp.png\]\]
+VER EL CIRCUITO ![](ControlTemp.png)
 
 Con este modificación se logró que la impresora funcione con una fuente de PC común, sin exigirla. Y la solución elegida fue bastante económica. El MOC, aisla la lógica de la impresora de los 220v de la red, y la salida de la fuente también está aislada por un transformador. También se exige menos la RAMPS, dado que el transistor que controlaba la corriente de la cama ahora maneja corrientes despreciables y trabaja frío.
 
