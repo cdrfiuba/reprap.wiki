@@ -98,7 +98,7 @@ Acá a venden en e-bay: http://www.ebay.com/itm/RepRap-PCB-Heatbed-MK2-Improved-
 por lo que la fuente que se utilice tiene que entregar unos 11A en 12v, dado que también alimenta a la resistencia del extrusor. La solución más cómoda es usar una fuente de PC que entregue unos 15A en 12v. Un poco más vendría bien para quedarnos tranquilos.
 
 Sobre el circuito impreso de la cama se apoya un vidrio con las siguientes características:
-![](https://labi.fi.uba.ar/chiliproject/attachments/1152/Vidrio.png)
+![](Vidrio.png)
 
 Y se lo sujeta con broches de librería metálicos como el de la imágen
 ![](https://labi.fi.uba.ar/chiliproject/attachments/1149/Broche.jpeg)
